@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hend Ahmed</h1>
+<h1 align="center">I'm Hend Ahmed</h1>
 <h3 align="center">Building end-to-end data pipelines — from extraction to insights.</h3>
 <h3 align="center">Data Engineer | ETL • Data Warehousing • Web Scraping • Power BI</h3>
 
